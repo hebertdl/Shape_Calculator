@@ -1,0 +1,15 @@
+C:\Dev\Training\BookClub\ShapeCalculator\ShapeCalcSharp\bin\Debug\net10.0\ShapeCalcSharp.exe
+C:\Dev\Training\BookClub\ShapeCalculator\ShapeCalcSharp\bin\Debug\net10.0\ShapeCalcSharp.deps.json
+C:\Dev\Training\BookClub\ShapeCalculator\ShapeCalcSharp\bin\Debug\net10.0\ShapeCalcSharp.runtimeconfig.json
+C:\Dev\Training\BookClub\ShapeCalculator\ShapeCalcSharp\bin\Debug\net10.0\ShapeCalcSharp.dll
+C:\Dev\Training\BookClub\ShapeCalculator\ShapeCalcSharp\bin\Debug\net10.0\ShapeCalcSharp.pdb
+C:\Dev\Training\BookClub\ShapeCalculator\ShapeCalcSharp\obj\Debug\net10.0\ShapeCalcSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\Training\BookClub\ShapeCalculator\ShapeCalcSharp\obj\Debug\net10.0\ShapeCalcSharp.AssemblyInfoInputs.cache
+C:\Dev\Training\BookClub\ShapeCalculator\ShapeCalcSharp\obj\Debug\net10.0\ShapeCalcSharp.AssemblyInfo.cs
+C:\Dev\Training\BookClub\ShapeCalculator\ShapeCalcSharp\obj\Debug\net10.0\ShapeCalcSharp.csproj.CoreCompileInputs.cache
+C:\Dev\Training\BookClub\ShapeCalculator\ShapeCalcSharp\obj\Debug\net10.0\ShapeCalcSharp.sourcelink.json
+C:\Dev\Training\BookClub\ShapeCalculator\ShapeCalcSharp\obj\Debug\net10.0\ShapeCalcSharp.dll
+C:\Dev\Training\BookClub\ShapeCalculator\ShapeCalcSharp\obj\Debug\net10.0\refint\ShapeCalcSharp.dll
+C:\Dev\Training\BookClub\ShapeCalculator\ShapeCalcSharp\obj\Debug\net10.0\ShapeCalcSharp.pdb
+C:\Dev\Training\BookClub\ShapeCalculator\ShapeCalcSharp\obj\Debug\net10.0\ShapeCalcSharp.genruntimeconfig.cache
+C:\Dev\Training\BookClub\ShapeCalculator\ShapeCalcSharp\obj\Debug\net10.0\ref\ShapeCalcSharp.dll

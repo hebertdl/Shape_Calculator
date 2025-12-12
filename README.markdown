@@ -1,81 +1,106 @@
-Clean Code Refactoring Demo: Shape Calculator
-This repository contains a simple Shape Calculator project implemented in multiple languages (Python, C#, TypeScript, and Vanilla JavaScript). The code is intentionally written with violations of Clean Code principles (e.g., SRP violations, poor naming, large functions, duplication) based on Robert C. Martin's Clean Code, up to Chapter 14.
-It is designed for a book club demo where participants pull the code, refactor it in ~5-minute increments (totaling ~45 minutes), and discuss improvements focusing on:
+# Clean Code Refactoring Demo: Shape Calculator
 
-SRP: Single Responsibility Principle – Split classes/functions to single responsibilities.
-Clear Naming: Use intention-revealing names to reduce comments.
-Small Functions: Refactor into small, single-purpose functions.
-DRY: Eliminate duplication for maintainability.
+git clone https://github.com/hebertdl/Shape_Calculator.git
 
-The project processes a hard-coded list of shapes (circle, square, rectangle, triangle), calculates areas and perimeters, and prints results.
-Expected Output
-textCircle area: 78.5 peri: 31.400000000000002
+This repository contains a simple **Shape Calculator** project implemented in multiple languages:
+
+- Python
+- C#
+- TypeScript
+- Vanilla JavaScript
+
+The code is **intentionally written poorly**, violating key Clean Code principles from Robert C. Martin's *Clean Code* (up to Chapter 14). Common issues include:
+
+- Violations of the **Single Responsibility Principle (SRP)**
+- Poor, unclear naming
+- Large, complex functions
+- Code duplication
+
+This project is designed for **book club demos** or learning sessions. Participants clone the code and refactor it collaboratively in short ~5-minute increments (total ~45 minutes), discussing improvements along the way.
+
+## Refactoring Goals
+
+Focus on applying these Clean Code principles:
+
+- **SRP**: Split classes/functions so each has a single responsibility.
+- **Clear Naming**: Use intention-revealing names to make code self-documenting.
+- **Small Functions**: Break code into small, focused functions that do one thing.
+- **DRY (Don't Repeat Yourself)**: Eliminate duplication for better maintainability.
+
+## Functionality
+
+The program processes a hard-coded list of shapes (circle, square, rectangle, triangle), calculates their **area** and **perimeter**, and prints the results.
+
+### Expected Output
+Circle area: 78.5 peri: 31.400000000000002
 Square area: 25 peri: 20
 Rect area: 24 peri: 20
 Triangle area: 6.0 peri: 12
-Prerequisites
 
-Git: Installed to clone the repo.
-Language-specific tools (detailed below).
-A terminal or command prompt.
 
-Clone the repo:
-Bashgit clone <repo-url>
+## Prerequisites
+
+- Git (to clone the repository)
+- Terminal or command prompt
+- Language-specific tools (see below)
+
+### Clone the Repository
+
+git clone <repo-url>
 cd <repo-folder>
-(If you are using separate repositories per language, clone each one accordingly.)
-Running the Python Version
-File: shape_calc.py
 
-Ensure Python 3.x is installed (download from python.org).
-Open a terminal and navigate to the folder containing shape_calc.py.
-Run the script:Bashpython shape_calc.py(On some systems, use python3 shape_calc.py.)
-Verify the output matches the expected results above.
+## Running the Code
 
-Running the C# Version
-File: Program.cs (in a .NET console app project)
+### Python Version (`shape_calc.py`)
 
-Ensure .NET SDK is installed (download from dotnet.microsoft.com).
-If not already set up, create a new console project:Bashdotnet new console -o ShapeCalcCSharp
-cd ShapeCalcCSharpReplace the generated Program.cs with the provided one.
-Build the project:Bashdotnet build
-Run the application:Bashdotnet run
-Verify the output matches the expected results above.
+**Requirements**: Python 3.x
 
-Note: The code uses List<Dictionary<string, double>> for shapes with an intentional "type" hack – great for refactoring discussions!
-Running the TypeScript Version
-File: shapeCalc.ts
 
-Ensure Node.js is installed (download from nodejs.org).
-Install TypeScript globally (if not already):Bashnpm install -g typescript ts-node
-Open a terminal and navigate to the folder containing shapeCalc.ts.
-Run the script directly with ts-node:Bashts-node shapeCalc.tsAlternatively, compile first:Bashtsc shapeCalc.ts
+python shape_calc.py
+### or on some systems
+python3 shape_calc.py
+
+
+### C# Version (Program.cs)
+**Requirements**: .NET SDK
+dotnet new console -o ShapeCalcCSharp
+cd ShapeCalcCSharp
+# Replace the generated Program.cs with the provided one
+dotnet build
+dotnet run
+
+
+# Typescript version 
+npm install -g typescript ts-node  # if not already installed
+ts-node shapeCalc.ts
+
+# Vanilla JavaScript Version (shapeCalc.js)
 node shapeCalc.js
-Verify the output matches the expected results above.
 
-Running the Vanilla JavaScript Version
-File: shapeCalc.js
 
-Ensure Node.js is installed (download from nodejs.org).
-Open a terminal and navigate to the folder containing shapeCalc.js.
-Run the script:Bashnode shapeCalc.js
-Verify the output matches the expected results above.
+# Refactoring Instructions
 
-Note: This is pure ES6+ JavaScript with no dependencies or build steps.
-Refactoring Instructions
+git checkout -b my-refactor
 
-Pull the code and create your own branch:Bashgit checkout -b my-refactor
-Run the initial version to confirm it works.
-Refactor in small steps (≈5 minutes each):
-Rename variables and functions for clarity.
-Replace magic numbers (e.g., 3.14) with well-named constants.
-Extract area and perimeter calculations into small, single-purpose functions.
-Separate printing/formatting from calculation logic (SRP).
-Eliminate duplicated logic (e.g., shared perimeter calculations).
-Break down complex parts (e.g., Heron's formula).
-Introduce shape-specific classes/objects (moving toward polymorphism).
-Consider loading shape data separately.
 
-Commit after each meaningful step with descriptive messages.
-Discuss as a group: How does each change align with Clean Code principles?
 
-If you encounter issues, double-check environment setup or look for typos. Enjoy the refactoring session!
+
+Run the original code to confirm it works and matches the expected output.
+Refactor in small, incremental steps (~5 minutes each):
+Rename variables/functions for clarity
+Replace magic numbers (e.g., 3.14) with named constants
+Extract area/perimeter logic into small, single-purpose functions
+Separate calculation from printing/formatting (SRP)
+Remove duplicated code
+Break down complex logic (e.g., Heron's formula)
+Introduce shape-specific classes/objects (toward polymorphism)
+Consider separating shape data from processing
+
+Commit after each meaningful change with a descriptive message.
+Discuss as a group: How does each change improve the code according to Clean Code principles?
+
+Enjoy the Session!
+This hands-on exercise is a great way to internalize Clean Code practices. Have fun refactoring, discussing, and improving the codebase together!
+If you run into issues, double-check your environment setup or look for typos.
+Happy coding! 🚀
+
